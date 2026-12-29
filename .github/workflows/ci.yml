@@ -1,20 +1,22 @@
-name:github actions ci
+name: GitHub Actions CI
 
 on:
   push:
-      branches:
-         - main
-         - develop
+    branches:
+      - main
+      - develop
 
 jobs:
-   build:
-     runs-on: ubuntu-latest
+  build:
+    runs-on: ubuntu-latest
 
-     steps:
-       - name: checkout repository
+    steps:
+      - name: Checkout repository
         uses: actions/checkout@v4
 
-       - name: run first ci command
-         run: echo"github actions is running successfully!"
+      - name: Run first CI command
+        run: echo "GitHub Actions is running successfully!"
+
+
 
 
