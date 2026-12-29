@@ -1,23 +1,28 @@
 
+name: Add job dependency using needs
+
+'on':
+  push:
+    branches:
+      - develop
+  workflow_dispatch:
+
 jobs:
-  test:
+  first-job:
+    name: First Job
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
+      - name: Display first job
+        run: echo "First job completed successfully"
 
-      - name: Run test
-        run: echo "Testing successful!"
-
-  build:
-    needs: test
+  second-job:
+    name: Second Job
+    needs: first-job
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
+      - name: Display second job
+        run: echo "Second job completed successfully"
 
-      - name: Run build
-        run: echo "Build successful!"
 
 
 
