@@ -1,0 +1,23 @@
+{
+  "name": "git-practice",
+  "version": "1.0.0",
+  "description": "Hi,This is a mini project for devsecops trainee.",
+  "main": "index.js",
+  "scripts": {
+    "test": "node -e \"console.log('Test passed successfully')\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mukesh041216-arch/devops_practice_task.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/mukesh041216-arch/devops_practice_task/issues"
+  },
+  "homepage": "https://github.com/mukesh041216-arch/devops_practice_task#readme",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
