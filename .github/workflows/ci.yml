@@ -1,40 +1,12 @@
-name: Node.js CI with Job Dependency
-
-'on':
-  push:
-    branches:
-      - develop
-  workflow_dispatch:
-
-jobs:
-  first-job:
-    name: Setup and Install Dependencies
-    runs-on: ubuntu-latest
-
-    steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Setup Node.js
-        uses: actions/setup-node@v4
-        with:
-          node-version: 22
-          cache: npm
-
       - name: Install dependencies
         run: npm ci
 
-      - name: Run tests
+      - name: Run linting
+        run: npm run lint
+
+      - name: Run unit tests
         run: npm test
 
-  second-job:
-    name: Second Job
-    needs: first-job
-    runs-on: ubuntu-latest
-
-    steps:
-      - name: Display success message
-        run: echo "First job completed and second job started successfully"
 
 
 
